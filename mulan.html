@@ -1,0 +1,292 @@
+
+            <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mulan - Mi Película Favorita</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: #fff;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%23b21f1f" width="100" height="100"/><path fill="%23fdbb2d" d="M0,0 L100,100 M100,0 L0,100" stroke-width="0"/></svg>');
+            background-size: cover;
+            position: relative;
+        }
+        
+        header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+        }
+        
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.8);
+            position: relative;
+            z-index: 1;
+            color: #fdbb2d;
+        }
+        
+        header p {
+            font-size: 1.5rem;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        
+        .main-content {
+            flex: 3;
+            min-width: 300px;
+            padding: 20px;
+        }
+        
+        .sidebar {
+            flex: 1;
+            min-width: 250px;
+            padding: 20px;
+            background: rgba(178, 31, 31, 0.2);
+            border-radius: 10px;
+            margin: 10px;
+        }
+        
+        section {
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #fdbb2d;
+            border-bottom: 2px solid #b21f1f;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            font-size: 2rem;
+        }
+        
+        h3 {
+            color: #fdbb2d;
+            margin: 15px 0 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .poster {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .poster img {
+            max-width: 100%;
+            border-radius: 10px;
+            border: 5px solid #fdbb2d;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        }
+        
+        .character-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .character {
+            text-align: center;
+            width: 150px;
+        }
+        
+        .character img {
+            width: 100%;
+            border-radius: 50%;
+            border: 3px solid #b21f1f;
+        }
+        
+        .character p {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        
+        blockquote {
+            font-style: italic;
+            border-left: 4px solid #fdbb2d;
+            padding-left: 20px;
+            margin: 20px 0;
+            font-size: 1.2rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            margin-top: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            
+            header h1 {
+                font-size: 2.5rem;
+            }
+            
+            header p {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MULAN</h1>
+            <p>La leyenda de una guerrera que desafió las tradiciones para salvar a su país</p>
+        </header>
+        
+        <div class="content">
+            <main class="main-content">
+                <section>
+                    <h2>Sinopsis</h2>
+                    <p>Mulan es una joven que no encaja en el papel tradicional de mujer en la China imperial. Cuando el emperador decreta que un hombre de cada familia debe alistarse en el ejército para defender el país de los invasores hunos, Mulan decide tomar el lugar de su anciano padre, disfrazándose de hombre para poder luchar.</p>
+                    
+                    <div class="poster">
+                        <img src="data:poster1.jpg width='400' height='600' viewBox='0 0 400 600'><rect fill='%231a2a6c' width='400' height='600'/><text x='200' y='300' font-family='Arial' font-size='30' fill='white' text-anchor='middle'>Póster de Mulan</text><rect fill='%23b21f1f' x='100' y='400' width='200' height='50'/><text x='200' y='430' font-family='Arial' font-size='20' fill='white' text-anchor='middle'>¡Ya disponible!</text></svg>" alt="Póster de Mulan">
+                    </div>
+                    
+                    <p>Bajo el nombre de Ping, se enfrenta a un riguroso entrenamiento y demuestra un valor excepcional, ganándose el respeto de sus compañeros y de su capitán. A lo largo de su journey, Mulan deberá mantener en secreto su identidad mientras lucha por salvar a China y traer honor a su familia.</p>
+                </section>
+                
+                <section>
+                    <h2>Personajes Principales</h2>
+                    <div class="character-gallery">
+                        <div class="character">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'><circle fill='%23fdbb2d' cx='75' cy='75' r='75'/><text x='75' y='80' font-family='Arial' font-size='15' fill='black' text-anchor='middle'>Mulan</text></svg>" alt="Mulan">
+                            <p>Mulan</p>
+                        </div>
+                        <div class="character">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'><circle fill='%231a2a6c' cx='75' cy='75' r='75'/><text x='75' y='80' font-family='Arial' font-size='15' fill='white' text-anchor='middle'>Capitán Li Shang</text></svg>" alt="Capitán Li Shang">
+                            <p>Capitán Li Shang</p>
+                        </div>
+                        <div class="character">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'><circle fill='%23b21f1f' cx='75' cy='75' r='75'/><text x='75' y='80' font-family='Arial' font-size='15' fill='white' text-anchor='middle'>Mushu</text></svg>" alt="Mushu">
+                            <p>Mushu</p>
+                        </div>
+                        <div class="character">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'><circle fill='%23666' cx='75' cy='75' r='75'/><text x='75' y='80' font-family='Arial' font-size='12' fill='white' text-anchor='middle'>Shan Yu</text></svg>" alt="Shan Yu">
+                            <p>Shan Yu</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <section>
+                    <h2>Impacto Cultural</h2>
+                    <p>Mulan (1998) se ha convertido en una de las películas más icónicas de Disney, no solo por su animación y música, sino también por su mensaje sobre la igualdad de género y el valor individual.</p>
+                    
+                    <blockquote>
+                        "La flor que florece en la adversidad es la más rara y hermosa de todas."
+                    </blockquote>
+                    
+                    <p>La película ha inspirado a millones de jóvenes alrededor del mundo, mostrando que el valor y la determinación no tienen género. Mulan representa el coraje de ser uno mismo incluso cuando las expectativas sociales dictan lo contrario.</p>
+                </section>
+            </main>
+            
+            <aside class="sidebar">
+                <section>
+                    <h2>Datos de la Película</h2>
+                    <h3>Fecha de Estreno</h3>
+                    <p>19 de junio de 1998</p>
+                    
+                    <h3>Director</h3>
+                    <p>Tony Bancroft y Barry Cook</p>
+                    
+                    <h3>Duración</h3>
+                    <p>88 minutos</p>
+                    
+                    <h3>Género</h3>
+                    <p>Animación, Aventura, Familiar</p>
+                    
+                    <h3>Premios</h3>
+                    <ul>
+                        <li>Nominada al Oscar por Mejor Banda Sonora</li>
+                        <li>Premio Annie por Logro Sobresaliente en Animación</li>
+                        <li>Premio Artios por Mejor Elenco para Voz</li>
+                    </ul>
+                </section>
+                
+                <section>
+                    <h2>Canciones Memorables</h2>
+                    <ol>
+                        <li>Reflejo (Reflection)</li>
+                        <li>Honrarás a los tuyos (Honor to Us All)</li>
+                        <li>Un chico ideal (I'll Make a Man Out of You)</li>
+                        <li>Chicas con clase (A Girl Worth Fighting For)</li>
+                    </ol>
+                </section>
+                
+                <section>
+                    <h2>Curiosidades</h2>
+                    <ul>
+                        <li>Mulan fue la primera película de Disney en tener una protagonista asiática</li>
+                        <li>Para prepararse, los animadores asistieron a clases de artes marciales</li>
+                        <li>El personaje de Mushu fue originalmente concebido como un dragón serio y majestuoso</li>
+                        <li>La película recaudó más de $300 millones en todo el mundo</li>
+                    </ul>
+                </section>
+            </aside>
+        </div>
+        
+        <footer>
+            <p>&copy; 2023 - Página creada por un fan de Mulan</p>
+            <p>Película favorita: Mulan (1998)</p>
+            <p>Esta página es un tributo y no está afiliada con The Walt Disney Company</p>
+        </footer>
+    </div>
+</body>
+</html>
